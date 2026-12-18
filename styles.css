@@ -30,7 +30,7 @@ body {
   background-color: white;
   color: var(--dark-brown);
   font-family: "Source Sans Pro", "Helvetica", sans-serif;
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 300;
   margin: 0;
   max-width: 1440px;
@@ -38,19 +38,20 @@ body {
 }
 @media screen and (min-width: 768px) {
   body {
-    font-size: 1rem;
+    font-size: 1.2rem;
     line-height: 2rem;
   }
 }
 @media screen and (min-width: 992px) {
   body {
     font-size: 1.35rem;
-    line-height: 38px;
+    line-height: 1.5;
   }
 }
 
 h1, h2 {
   font-family: "Carter One", serif;
+  // text-wrap: balance;
 }
 
 h3 {
@@ -125,7 +126,7 @@ img {
 }
 @media screen and (min-width: 768px) {
   .bottom-adjust {
-    bottom: -25px;
+    bottom: -2.75rem;
   }
 }
 
@@ -168,9 +169,22 @@ img {
   border: 0;
   background-color: transparent;
   color: white;
-  display: inline-block;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
   font-size: 1.2rem;
   padding: 0 0.75rem;
+  transition: all 0.25s ease-in-out;
+}
+
+.mobile-menu__btn:hover, .mobile-menu__btn:focus {
+  background-color: var(--main-red);
+}
+
+.mobile-menu__btn-icon {
+  display: block;
+  height: 1.4rem;
 }
 
 .mobile-menu {
@@ -325,8 +339,9 @@ img {
   /* background-color: transparent; */
   border: none;
   color: var(--neutral-light-tan);
+  cursor: pointer;
   font-weight: bold;
-  font-size: 0.9em;
+  font-size: 0.8em;
   letter-spacing: 0.1em;
   padding: 0 1.5rem;
   transition: 0.2s;
@@ -343,6 +358,11 @@ img {
 
 .top-nav__btn:focus {
   background-color: var(--main-red);
+}
+
+.top-nav__search-btn svg {
+  fill: var(--neutral-light-tan);
+  height: 0.8em;
 }
 
 .top-nav__menu-btn {
@@ -451,7 +471,9 @@ img {
 }
 .top-nav__user-opt a, .top-nav__user-opt a:visited {
   align-self: center;
-  display: block;
+  display: flex;
+  align-items: center;
+  height: 100%;
   color: var(--neutral-light-tan);
   padding: 0 1rem;
   transition: 0.2s;
@@ -464,6 +486,13 @@ img {
 }
 .top-nav__user-opt a:focus {
   outline: 2px solid mediumaquamarine;
+}
+
+.top-nav__user-opt .icon-user,
+.top-nav__user-opt .icon-bag {
+  display: block;
+  fill: var(--neutral-light-tan);
+  height: 1em;
 }
 
 .top-nav__menu--active {
@@ -557,6 +586,7 @@ img {
   .btn {
     font-size: 1.5rem;
     letter-spacing: 0.04rem;
+    padding: 1rem 1.5rem;
   }
 }
 
@@ -568,6 +598,7 @@ img {
 
 .btn--red:hover {
   background-color: var(--highlight-red);
+  color: var(--main-red);
 }
 
 .btn--red:active {
@@ -585,7 +616,7 @@ img {
 }
 
 .btn--brown:hover {
-  background-color: black;
+  background-color: var(--main-red);
 }
 
 .btn--brown:active {
@@ -629,17 +660,30 @@ img {
   text-decoration: none;
   transition: 0.2s;
 }
+
+.link svg {
+  display: inline-block;
+  fill: inherit;
+  height: 0.8em;
+}
+
 .link .fa-external-link {
   font-size: 0.8em;
 }
 
 .link--red, .link--red:visited {
+  border-bottom: 3px solid transparent;
   color: var(--main-red);
+  transition: all 0.25s ease-in-out;
+}
+
+.link--red svg {
+  fill: var(--main-red);
 }
 
 .link--red:hover {
-  color: var(--highlight-red);
-  border-bottom: 2px solid var(--highlight-red);
+  color: var(--dark-brown);
+  border-bottom: 3px solid var(--highlight-red);
 }
 
 .link--red:active {
@@ -653,11 +697,17 @@ img {
 }
 
 .link--green, .link--green:visited {
+  border-bottom: 3px solid transparent;
   color: var(--main-green);
+  transition: all 0.25s ease-in-out;
+}
+
+.link--green svg {
+  fill: var(--main-green);
 }
 
 .link--green:hover {
-  color: var(--highlight-green);
+  color: var(--dark-brown);
   border-bottom: 3px solid var(--highlight-green);
 }
 
@@ -672,11 +722,17 @@ img {
 }
 
 .link--brown, .link--brown:visited {
+  // border-bottom: 3px solid transparent;
+  color: var(--neutral-brown);
+  transition: all 0.25s ease-in-out;
+}
+
+.link--brown svg {
   color: var(--neutral-brown);
 }
 
 .link--brown:hover {
-  color: black;
+  color: var(--main-red);
 }
 
 .link--brown:active {
@@ -751,7 +807,7 @@ header {
     width: 400px;
     margin: 0;
     margin-left: 5%;
-    z-index: 0;
+    z-index: 2;
   }
 }
 @media screen and (min-width: 992px) {
@@ -843,6 +899,11 @@ main {
   }
 }
 
+.products__title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
 .products__container {
   display: block;
   margin: 0 auto;
@@ -891,6 +952,15 @@ p.products__diet-descr {
   font-weight: 300;
 }
 
+.scroll-btn img {
+  cursor: pointer;
+  transition: all 0.25s ease-in-out
+}
+
+.scroll-btn img:hover, .scroll-btn img:focus {
+  opacity: 0.85;
+}
+
 /* ----------
 * Our Promise
 ----------- */
@@ -931,6 +1001,10 @@ p.products__diet-descr {
     margin: 0 0 0 5%;
     width: 40%;
   }
+}
+
+.our-promise__header {
+  text-wrap: balance;
 }
 
 /* ----------
@@ -1434,33 +1508,38 @@ p.products__diet-descr {
 @media screen and (min-width: 768px) {
   .contact-us__container .contact-us__contact-info {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 1.5rem;
   }
 }
 .contact-us__container .contact-us__contact-info a, .contact-us__container .contact-us__contact-info a:visited {
   color: white;
   display: block;
+  // font-size: 1rem;
   padding: 0.25rem;
-  text-decoration: none;
+  // text-decoration: none;
   transition: 0.2s;
 }
 @media screen and (min-width: 768px) {
   .contact-us__container .contact-us__contact-info a, .contact-us__container .contact-us__contact-info a:visited {
     display: inline;
+    text-decoration: underline;
   }
 }
 @media screen and (min-width: 992px) {
   .contact-us__container .contact-us__contact-info a, .contact-us__container .contact-us__contact-info a:visited {
     color: var(--main-red);
+    text-decoration: underline;
   }
 }
 .contact-us__container .contact-us__contact-info a:hover {
-  text-decoration: underline;
+  // color: var(--dark-brown);
+  text-decoration: none;
 }
 @media screen and (min-width: 992px) {
   .contact-us__container .contact-us__contact-info a:hover {
-    color: var(--highlight-red);
-    text-decoration: underline;
+    color: var(--dark-brown);
+    text-decoration: none;
   }
 }
 .contact-us__container .contact-us__contact-info a:active {
@@ -1518,7 +1597,7 @@ p.products__diet-descr {
   max-width: 150px;
 }
 .footer__info .footer__address {
-  font-size: 0.8rem;
+  font-size: 1rem;
   line-height: 1.5rem;
 }
 .footer__info .footer__social-media {
@@ -1550,7 +1629,7 @@ p.products__diet-descr {
 
 .footer__legal {
   color: white;
-  font-size: 0.65em;
+  font-size: 0.95rem;
   text-align: center;
 }
 .footer__legal a, .footer__legal a:visited {

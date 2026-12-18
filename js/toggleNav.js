@@ -1,21 +1,22 @@
 function openShop() {
+  // Roasted Coffee
   // document.getElementById("topNav").style.height = "100%";
-  let menu = document.getElementById("shop-menu");
-  let otherA = document.getElementById("location-menu");
-  let otherB = document.getElementById("about-menu");
+  let menu = document.getElementById("roast-menu");
+  let otherA = document.getElementById("drink-menu");
+  let otherB = document.getElementById("location-menu");
   menu.classList.toggle("top-nav__menu-overlay-open");
   otherA.classList.remove("top-nav__menu-overlay-open");
   otherB.classList.remove("top-nav__menu-overlay-open");
 }
 function closeShop() {
-  document.getElementById("shop-menu").classList.toggle("top-nav__menu-overlay-open");
+  document.getElementById("roast-menu").classList.toggle("top-nav__menu-overlay-open");
 }
 
 function openLocation() {
   // document.getElementById("topNav").style.height = "100%";
   let menu = document.getElementById("location-menu");
-  let otherA = document.getElementById("shop-menu");
-  let otherB = document.getElementById("about-menu");
+  let otherA = document.getElementById("roast-menu");
+  let otherB = document.getElementById("drink-menu");
 
   menu.classList.toggle("top-nav__menu-overlay-open");
   
@@ -27,9 +28,10 @@ function closeLocation() {
 }
 
 function openAbout() {
+  // Ready to Drink
   // document.getElementById("topNav").style.height = "100%";
-  let menu = document.getElementById("about-menu");
-  let otherA = document.getElementById("shop-menu");
+  let menu = document.getElementById("drink-menu");
+  let otherA = document.getElementById("roast-menu");
   let otherB = document.getElementById("location-menu");
 
   menu.classList.toggle("top-nav__menu-overlay-open");
@@ -37,38 +39,38 @@ function openAbout() {
   otherB.classList.remove("top-nav__menu-overlay-open");
 }
 function closeAbout() {
-  document.getElementById("about-menu").classList.toggle("top-nav__menu-overlay-open");
+  document.getElementById("drink-menu").classList.toggle("top-nav__menu-overlay-open");
 }
 
-function openContact() {
-  // document.getElementById("topNav").style.height = "100%";
-  let menu = document.getElementById("contact-menu");
-  let otherA = document.getElementById("shop-menu");
-  let otherB = document.getElementById("location-menu");
-  let otherC = document.getElementById("about-menu");
+// function openContact() {
+//   // document.getElementById("topNav").style.height = "100%";
+//   let menu = document.getElementById("contact-menu");
+//   let otherA = document.getElementById("shop-menu");
+//   let otherB = document.getElementById("location-menu");
+//   let otherC = document.getElementById("about-menu");
 
-  menu.classList.toggle("top-nav__menu-overlay-open");
-  otherA.classList.remove("top-nav__menu-overlay-open");
-  otherB.classList.remove("top-nav__menu-overlay-open");
-  otherC.classList.remove("top-nav__menu-overlay-open");
-}
-function closeContact() {
-  document.getElementById("contact-menu").classList.toggle("top-nav__menu-overlay-open");
-}
+//   menu.classList.toggle("top-nav__menu-overlay-open");
+//   otherA.classList.remove("top-nav__menu-overlay-open");
+//   otherB.classList.remove("top-nav__menu-overlay-open");
+//   otherC.classList.remove("top-nav__menu-overlay-open");
+// }
+// function closeContact() {
+//   document.getElementById("contact-menu").classList.toggle("top-nav__menu-overlay-open");
+// }
 
 function toggleSearch(){
   let search = document.getElementById("searchBar");
 
-  let otherA = document.getElementById("shop-menu");
-  let otherB = document.getElementById("location-menu");
-  let otherC = document.getElementById("about-menu");
-  let otherD = document.getElementById("contact-menu");
+  let otherA = document.getElementById("roast-menu");
+  let otherB = document.getElementById("drink-menu");
+  let otherC = document.getElementById("location-menu");
+  // let otherD = document.getElementById("contact-menu");
 
   search.classList.toggle("top-nav__searchbar--open");
   otherA.classList.remove("top-nav__menu-overlay-open");
   otherB.classList.remove("top-nav__menu-overlay-open");
   otherC.classList.remove("top-nav__menu-overlay-open");
-  otherD.classList.remove("top-nav__menu-overlay-open");
+  // otherD.classList.remove("top-nav__menu-overlay-open");
 }
 
 

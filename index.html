@@ -5,20 +5,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arabica Coffee | Home</title>
-  <!-- FOR FAVICON -->
-  <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
   <link rel="manifest" href="/manifest.json">
   <meta name="msapplication-TileColor" content="#ffffff">
   <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
@@ -30,8 +17,6 @@
   <!-- CSS -->
   <link rel="stylesheet" href="styles.css">
 
-  <!-- FONT AWESOME -->
-  <script src="https://kit.fontawesome.com/7334f54e3a.js" crossorigin="anonymous"></script>
 </head>
 <body>
   <!-- <nav class="main-nav">
@@ -87,7 +72,7 @@
       <div class="main-nav__nav-section main-nav__logo">
         <img src="img/logo-normal-white.png" alt="Arabica Premium Coffee">
       </div>
-      <button title="Menu" onclick="openMobile()" class="mobile-menu__btn"><i class="fas fa-bars"></i> Menu</button>
+      <button title="Menu" onclick="openMobile()" class="mobile-menu__btn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="#ffffff" class="mobile-menu__btn-icon"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg> Menu</button>
     </div>
     <div class="mobile-menu" id="mobileMenu">
       <a href="javascript:void(0)" class="closebtn" onclick="closeMobile()">&times;</a>
@@ -98,10 +83,10 @@
         </div>
         <label for="search" class="sr-only">Search</label>
         <input name="search" type="text" placeholder="Search..." class="mobile-nav__searchbar" aria-label="Searchbox"/>
-        <a href="#">Shop</a>
+        <a href="#">Roasted Coffee</a>
+        <a href="#">Ready to Drink</a>
+        <a href="#">Gifts</a>
         <a href="#">Locations</a>
-        <a href="#">About Us</a>
-        <a href="#">Contact Us</a>
       </div>
     </div>
   </nav>
@@ -109,31 +94,33 @@
     <div class="main-nav__nav-section main-nav__logo">
       <img src="img/logo-normal-white.png" alt="Arabica Premium Coffee">
     </div>
-    <button class="top-nav__btn top-nav__menu-btn" title="Shop" onclick="openShop()"><span class="top-nav__menu-btn__desktop">Shop</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
-    <div id="shop-menu" class="top-nav__menu-overlay">
+    <button class="top-nav__btn top-nav__menu-btn" title="Roasted Coffee" onclick="openShop()"><span class="top-nav__menu-btn__desktop">Roasted Coffee</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
+    <div id="roast-menu" class="top-nav__menu-overlay">
       <a href="javascript:void(0)" class="closebtn" onclick="closeShop()">&times;</a> 
       <div class="top-nav__menu">
-        <a href="/">Shop Online</a>
-        <a href="/">All Products</a>
-        <a href="/">Subscribe & Save</a>
-        <a href="/">Wholesale</a>
-        <a href="/">Coffee Beans</a>
-        <a href="/">Coffee Drinks</a>
-        <a href="/">Chocolate</a>
-        <a href="/">Souvenirs & Swag</a>
+        <a href="/">Best Sellers</a>
+        <a href="/">New Arrivals</a>
+        <a href="/">Blend</a>
+        <a href="/">Decaf</a>
+        <a href="/">Organic</a>
+        <a href="/">Dark Roast</a>
+        <a href="/">Medium Roast</a>
+        <a href="/">Light Roast</a>
       </div>
     </div>
-    <button class="top-nav__btn top-nav__menu-btn" title="Locations" onclick="openLocation()"><span class="top-nav__menu-btn__desktop">Locations</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
-    <div id="location-menu" class="top-nav__menu-overlay">
-      <a href="javascript:void(0)" class="closebtn" onclick="closeLocation()">&times;</a> 
+    <button class="top-nav__btn top-nav__menu-btn" title="Ready to Drink" onclick="openAbout()"><span class="top-nav__menu-btn__desktop">Ready to Drink</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
+    <div id="drink-menu" class="top-nav__menu-overlay">
+      <a href="javascript:void(0)" class="closebtn" onclick="closeAbout()">&times;</a> 
       <div class="top-nav__menu">
-        <a href="/">Retailers Near You</a>
-        <a href="/">Arabica Stores</a>
-        <a href="/">Factory Locations</a>
+        <a href="/">Best Sellers</a>
+        <a href="/">New Arrivals</a>
+        <a href="/">Cold Brew</a>
+        <a href="/">Non Dairy</a>
+        <a href="/">Wholesale</a>
       </div>
     </div> 
-    <button class="top-nav__btn top-nav__menu-btn" title="About Us" onclick="openAbout()"><span class="top-nav__menu-btn__desktop">About Us</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
-    <div id="about-menu" class="top-nav__menu-overlay">
+    <button class="top-nav__btn top-nav__menu-btn" title="Gifts"><span class="top-nav__menu-btn__desktop">Gifts</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
+    <!-- <div id="about-menu" class="top-nav__menu-overlay">
       <a href="javascript:void(0)" class="closebtn" onclick="closeAbout()">&times;</a> 
       <div class="top-nav__menu">
         <a href="/">Company </a>
@@ -144,29 +131,29 @@
         <a href="/">Our Crew</a>
         <a href="/">Our Blog</a>
       </div>
-    </div>
-    <button class="top-nav__btn top-nav__menu-btn" title="Contact Us" onclick="openContact()"><span class="top-nav__menu-btn__desktop">Contact Us</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
-    <div id="contact-menu" class="top-nav__menu-overlay">
-      <a href="javascript:void(0)" class="closebtn" onclick="closeContact()">&times;</a> 
+    </div> -->
+    <button class="top-nav__btn top-nav__menu-btn" title="Locations" onclick="openLocation()"><span class="top-nav__menu-btn__desktop">Locations</span><span class="top-nav__menu-btn__mobile"><i class="fa-solid fa-angle-down"></i></span></button>
+    <div id="location-menu" class="top-nav__menu-overlay">
+      <a href="javascript:void(0)" class="closebtn" onclick="closeLocation()">&times;</a> 
       <div class="top-nav__menu">
-        <a href="/">Order Status</a>
-        <a href="/">Customer Support</a>
-        <a href="/">Technical Support</a>
+        <a href="/">Retailers Near You</a>
+        <a href="/">Arabica Cafes</a>
+        <a href="/">Factory Locations</a>
         <a href="/">Returns</a>
       </div>
     </div>
     
-    <button class="top-nav__btn top-nav__search-btn" title="Search Button" onclick="toggleSearch()"><i class="fas fa-search"></i></button>
+    <button class="top-nav__btn top-nav__search-btn" title="Search Button" onclick="toggleSearch()"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg></button>
     <label for="search" class="sr-only">Search</label>
     <input name="search" type="text" placeholder="Search..." class="top-nav__searchbar" id="searchBar" aria-label="Searchbox"/>
     <div class="top-nav__user-opt">
-      <a href="#" title="Visit your account"><i class="fas fa-user-circle"></i></a>
-      <a href="#" title="View your cart"><i class="fas fa-shopping-bag"></i></a>
+      <a href="#" title="Visit your account"><svg class="icon-user" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M399 384.2C376.9 345.8 335.4 320 288 320l-64 0c-47.4 0-88.9 25.8-111 64.2 35.2 39.2 86.2 63.8 143 63.8s107.8-24.7 143-63.8zM0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0zm256 16a72 72 0 1 0 0-144 72 72 0 1 0 0 144z"/></svg></a>
+      <a href="#" title="View your cart"><svg class="icon-bag" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M160 80c0-35.3 28.7-64 64-64s64 28.7 64 64l0 48-128 0 0-48zm-48 48l-64 0c-26.5 0-48 21.5-48 48L0 384c0 53 43 96 96 96l256 0c53 0 96-43 96-96l0-208c0-26.5-21.5-48-48-48l-64 0 0-48c0-61.9-50.1-112-112-112S112 18.1 112 80l0 48zm24 48a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm152 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/></svg></a>
     </div>
   </nav>
   <header class="header">
     <!-- <div class="paper-nav-bottom"><img src="img/paper-tear-dark-brown-1450w.png" alt=""></div> -->
-    <div class="paper-bottom bottom-adjust"><img src="img/paper-tear-white-2500w.png" alt="" /></div>
+    <div class="paper-bottom bottom-adjust"><img src="img/paper-tear-white-2500w.png" alt="" loading="lazy" /></div>
     <div class="header__container">
       <h1 class="sr-only">Arabica Premium Coffee</h1>
       <h2 class="header__heading">The very best. <br/>Just for you.</h2>
@@ -176,11 +163,11 @@
   </header>
   <main>
     <section class="products">
-      <h2 class="sr-only">Our Featured Products</h2>
+      <h2 class="products__title">New Arrivals</h2>
       <div class="products__container">
         <div id="scroll-feature" class="horiz-scroll">
           <div class="scroller">
-            <div class="left-scroll invisible">
+            <div class="scroll-btn left-scroll invisible">
               <p><img src="img/left-arrow.png" alt="left scroll arrow" style="width:75%;height:auto;"></p>
             </div>
             <div class="scroll-btn right-scroll">
@@ -188,22 +175,22 @@
             </div>
             <div class="scroll-images scrollable-x">
               <button class="products__items">
-                <img src="img/product-1-milk-bottle-vanilla-600x600.png" alt="Vanilla Coffee" />
+                <img src="img/product-1-milk-bottle-vanilla-600x600.png" alt="Vanilla Coffee" loading="lazy" />
                 <p><span class="products__title">Arabica Coffee &mdash; Vanilla</span> <br/><span class="products__size">16oz. bottle</span> <br/><span class="products__price">from $4.25 USD</span></p>
                 <p class="products__diet-descr">Dairy Free | Non-GMO | Low Sugar</p>
               </button>
               <button class="products__items">
-                <img src="img/product-2-milk-bottle-mint-600x600.png" alt="Mint Chocolate Coffee" />
+                <img src="img/product-2-milk-bottle-mint-600x600.png" alt="Mint Chocolate Coffee" loading="lazy" />
                 <p><span class="products__title">Arabica Coffee &mdash; Mint Chocolate</span> <br/><span class="products__size">16oz. bottle</span> <br/><span class="products__price">from $4.25 USD</span></p>
                 <p class="products__diet-descr">Dairy Free | Non-GMO | Low Sugar</p>
               </button>
               <button class="products__items">
-                <img src="img/product-3-milk-bottle-original-600x600.png" alt="Arabica Original Coffee" />
+                <img src="img/product-3-milk-bottle-original-600x600.png" alt="Arabica Original Coffee" loading="lazy "/>
                 <p><span class="products__title">Arabica Coffee &mdash; Original</span> <br/><span class="products__size">16oz. bottle</span> <br/><span class="products__price">from $4.25 USD</span></p>
                 <p class="products__diet-descr">Dairy Free | Non-GMO | Low Sugar</p>
               </button>
               <button class="products__items">
-                <img src="img/product-4-milk-bottle-blueberry-600x600.png" alt="Blueberry Coffee" />
+                <img src="img/product-4-milk-bottle-blueberry-600x600.png" alt="Blueberry Coffee" loading="lazy" />
                 <p><span class="products__title">Arabica Coffee &mdash; Blueberry</span> <br/><span class="products__size">16oz. bottle</span> <br/><span class="products__price">from $4.25 USD</span></p>
                 <p class="products__diet-descr">Dairy Free | Non-GMO | Low Sugar</p>
               </button> 
@@ -236,8 +223,8 @@
       </div> -->
     </section>
     <section class="our-promise fade">
-      <div class="paper-top"><img src="img/paper-tear-white-2500w.png" alt="" /></div>
-      <div class="paper-bottom"><img src="img/paper-tear-white-2500w.png" alt="" /></div>
+      <div class="paper-top"><img src="img/paper-tear-white-2500w.png" alt="" loading="lazy"/></div>
+      <div class="paper-bottom"><img src="img/paper-tear-white-2500w.png" alt="" loading="lazy" /></div>
       <div class="fade">
         <div class="our-promise__container">
           <h2 class="our-promise__header">Our promise to you</h2>
@@ -251,9 +238,9 @@
       <div class="our-story__container">
         <div class="our-story__img">
           <picture>
-            <source media="(min-width: 768px)" srcset="img/our-story-founder-img-tablet.jpg">
-            <source media="(min-width: 992x)" srcset="img/our-story-founder-img-desktop.jpg">
-            <img src="img/our-story-founder-img-phone.jpg" alt="Our Founder">
+            <source media="(min-width: 768px)" srcset="img/our-story-founder-img-tablet.jpg" loading="lazy">
+            <source media="(min-width: 992x)" srcset="img/our-story-founder-img-desktop.jpg" loading="lazy">
+            <img src="img/our-story-founder-img-phone.jpg" alt="Our Founder" loading="lazy">
           </picture> 
           <!-- <img src="img/our-story-founder-img.png" alt="Our Founder"/> -->
         </div>
@@ -269,15 +256,15 @@
       <h2>Our Goals</h2>
       <div class="our-goals__container">
         <div class="our-goals__container-item">
-          <img src="img/goals-1-community.jpg" alt=""/>
+          <img src="img/goals-1-community.jpg" alt="" loading="lazy"/>
           <p>Improve the well-being of our local community</p>
         </div>
         <div class="our-goals__container-item">
-          <img src="img/goals-2-environment.jpg" alt=""/>
+          <img src="img/goals-2-environment.jpg" alt="" loading="lazy "/>
           <p>Raise awareness for how businesses can support the environment</p>
         </div>
         <div class="our-goals__container-item">
-          <img src="img/goals-3-equality.jpg" alt=""/>
+          <img src="img/goals-3-equality.jpg" alt="" loading="lazy" />
           <p>Encourage equality in international trade</p>
         </div>
       </div>
@@ -289,33 +276,33 @@
         <a href="/" class="btn btn--outline">Learn More</a>
         <div class="giving-back__logos-container">
           <div class="giving-back__logos-item">
-            <img src="img/logo-1-conservation.png" alt=""/>
+            <img src="img/logo-1-conservation.png" alt="" loading="lazy" />
           </div>
           <div class="giving-back__logos-item">
-            <img src="img/logo-2-rainforest.png" alt=""/>
+            <img src="img/logo-2-rainforest.png" alt="" loading="lazy" />
           </div>
           <div class="giving-back__logos-item">
-            <img src="img/logo-3-fair-trade.png" alt=""/>
+            <img src="img/logo-3-fair-trade.png" alt="" loading="lazy" />
           </div>
           <div class="giving-back__logos-item">
-            <img src="img/logo-4-living-waters.png" alt=""/>
+            <img src="img/logo-4-living-waters.png" alt="" loading="lazy" />
           </div>
         </div>
       </div>
     </section>
     <section class="map">
-      <div class="paper-top"><img src="img/paper-tear-white-thin-1530w.png" alt="" /></div>
-      <div class="paper-bottom"><img src="img/paper-tear-white-thin-1530w.png" alt="" /></div>
+      <div class="paper-top"><img src="img/paper-tear-white-thin-1530w.png" alt="" loading="lazy" /></div>
+      <div class="paper-bottom"><img src="img/paper-tear-white-thin-1530w.png" alt="" loading="lazy" /></div>
       <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d104605.9588546684!2d-122.43458814203342!3d37.78938098529307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1scoffee%20san%20francisco!5e0!3m2!1sen!2sus!4v1669664675187!5m2!1sen!2sus" class="map__embed" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </section>
     <section class="commitment">
       <div class="commitment__container">
         <div class="commitment__statement">
-          <div class="commitment__img"><img src="img/clean-commitment-hand-heart-600w.png" alt=""></div>
+          <div class="commitment__img"><img src="img/clean-commitment-hand-heart-600w.png" alt="" loading="lazy" /></div>
           <div class="commitment__copy">
             <h2>Our Clean Commitment</h2>
             <p>Read our company's 10 year action plan about our commitment to make Arabica Premium Coffee 100% green and <b>Farmer First</b>.</p>
-            <a href="/" class="link link--red">Read Plan <span style="display:inline-block;rotate:-45deg;"><i class="far fa-arrow-alt-circle-right"></i></span></a>
+            <a href="/" class="link link--red">Read Plan <span style="display:inline-block;rotate:-45deg;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 256 256 0 1 0 -512 0zm387.3 11.3c6.2-6.2 6.2-16.4 0-22.6l-104-104c-4.6-4.6-11.5-5.9-17.4-3.5S256 145.5 256 152l0 72-104 0c-13.3 0-24 10.7-24 24l0 16c0 13.3 10.7 24 24 24l104 0 0 72c0 6.5 3.9 12.3 9.9 14.8s12.9 1.1 17.4-3.5l104-104z"/></svg></span></a>
           </div>
         </div>
         <div class="latest-news">
@@ -325,17 +312,17 @@
             <article class="latest-news__item">
               <h3>An Interview With Our Coffee Byer</h3>
               <p>This World Fair Trade Day, find out how Arabica's Coffee Buyer, Matt McDonald, discovered his passion for coffee and why he chose to work for a pioneering fairtrade coffee company.</p>
-              <a href="/" class="link link--green">Read More <span style="display:inline-block;rotate:-45deg;"><i class="far fa-arrow-alt-circle-right"></i></span></a>
+              <a href="/" class="link link--green">Read More <span style="display:inline-block;rotate:-45deg;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 256 256 0 1 0 -512 0zm387.3 11.3c6.2-6.2 6.2-16.4 0-22.6l-104-104c-4.6-4.6-11.5-5.9-17.4-3.5S256 145.5 256 152l0 72-104 0c-13.3 0-24 10.7-24 24l0 16c0 13.3 10.7 24 24 24l104 0 0 72c0 6.5 3.9 12.3 9.9 14.8s12.9 1.1 17.4-3.5l104-104z"/></svg></span></a>
             </article>
             <hr/>
             <article class="latest-news__item">
               <h3>We Feed The World</h3>
               <p>Arabica Premium Coffee is a proud sponsor of the international photography exhibition, "We Feed the World".</p>
-              <a href="/" class="link link--green">Read More <span style="display:inline-block;rotate:-45deg;"><i class="far fa-arrow-alt-circle-right"></i></span></a>
+              <a href="/" class="link link--green">Read More <span style="display:inline-block;rotate:-45deg;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 256 256 0 1 0 -512 0zm387.3 11.3c6.2-6.2 6.2-16.4 0-22.6l-104-104c-4.6-4.6-11.5-5.9-17.4-3.5S256 145.5 256 152l0 72-104 0c-13.3 0-24 10.7-24 24l0 16c0 13.3 10.7 24 24 24l104 0 0 72c0 6.5 3.9 12.3 9.9 14.8s12.9 1.1 17.4-3.5l104-104z"/></svg></span></a>
             </article>
             <div class="latest-news__more-stories-container">
-              <img src="img/swivel.svg" alt=""/>
-              <a href="/" class="link link--brown">Read more Stories <span style="display:inline-block;rotate:-45deg;"><i class="far fa-arrow-alt-circle-right"></i></span></a>
+              <img src="img/swivel.svg" alt=""loading="lazy"  />
+              <a href="/" class="link link--brown">Read more Stories <span style="display:inline-block;rotate:-45deg;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 256 256 0 1 0 -512 0zm387.3 11.3c6.2-6.2 6.2-16.4 0-22.6l-104-104c-4.6-4.6-11.5-5.9-17.4-3.5S256 145.5 256 152l0 72-104 0c-13.3 0-24 10.7-24 24l0 16c0 13.3 10.7 24 24 24l104 0 0 72c0 6.5 3.9 12.3 9.9 14.8s12.9 1.1 17.4-3.5l104-104z"/></svg></span></a>
             </div>
           </div>
         </div>
@@ -344,10 +331,10 @@
     </section>
     <section class="contact-us">
       <div class="paper-rev-bottom contact-us__paper">
-        <img src="img/paper-tear-dark-brown-1450w.png" alt=""/>
+        <img src="img/paper-tear-dark-brown-1450w.png" alt="" loading="lazy" />
       </div>
       <div class="contact-us__container">
-        <img src="img/purple-swirl.png" alt=""/>
+        <img src="img/purple-swirl.png" alt="" loading="lazy" />
         <h2>Drop us a Line</h2>
         <p>If you have any questions or concerns, please contact us!</p>
         <a href="/" class="btn btn--red">Contact Form</a>
@@ -359,7 +346,7 @@
   <footer class="footer">
     <div class="footer__flex-container">
       <div class="footer__content footer__info">
-        <img src="img/logo-normal-white.png" alt="Arabica Logo"/>
+        <img src="img/logo-normal-white.png" alt="Arabica Logo" loading="lazy" />
         <p class="footer__address">1523 Market St, Suite 120 <br/>San Francisco, CA 94118</p>
         <p class="footer__social-media"><i class="fab fa-facebook-square" title="Follow us on Facebook"></i> <i class="fab fa-instagram-square" title="Follow us on Instagram"></i> <i class="fab fa-linkedin" title="Connect on LinkedIn"></i> <i class="fab fa-twitter-square" title="Follow us on Twitter"></i></p>
       </div>
@@ -417,8 +404,9 @@
           <p>Locations</p>
           <div class="footer__nav-desktop-links">
             <a href="#">Retailers Near You</a>
-            <a href="#">Arabica Stores</a>
+            <a href="#">Arabica Cafes</a>
             <a href="#">Factory Locations</a>
+            <a href="#">Returns</a>
           </div>
         </div>
         <div class="footer__nav-desktop-item">
@@ -449,11 +437,11 @@
       <p>Arabica Premium Coffee | Copyright 2019 | All rights reserved.</p>
     </div>
   </footer>
-  <script src="http://code.jquery.com/jquery-2.1.4.min.js"></script>
-  <script src="js/toggleNav.min.js"></script> 
-<script src="js/scroll.min.js"></script>
-<script src="js/redundantNav.min.js"></script>
-<script type="text/javascript">
+  <script src="http://code.jquery.com/jquery-2.1.4.min.js" defer></script>
+  <script src="js/toggleNav.min.js" defer></script> 
+<script src="js/scroll.min.js" defer></script>
+<script src="js/redundantNav.min.js" defer></script>
+<script type="text/javascript" defer>
 
   var _gaq = _gaq || [];
   _gaq.push(['_setAccount', 'UA-36251023-1']);
