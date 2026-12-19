@@ -341,7 +341,7 @@ img {
   color: var(--neutral-light-tan);
   cursor: pointer;
   font-weight: bold;
-  font-size: 0.8em;
+  font-size: clamp(.8rem, .75em, 1.2rem);
   letter-spacing: 0.1em;
   padding: 0 1.5rem;
   transition: 0.2s;
@@ -381,6 +381,20 @@ img {
 @media screen and (min-width: 768px) {
   .top-nav__menu-btn__desktop {
     display: inline;
+  }
+
+  .top-nav__menu-btn__dropdown {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  .top-nav__menu-btn__dropdown::after {
+    content: '';
+    background: url('img/icon-caret-down-tan.svg') no-repeat center / contain;
+    display: inline-block;
+    filter: brightness(1);
+    height: 1rem;
+    width: 1rem;
   }
 
   .top-nav__menu-btn__mobile {
@@ -975,13 +989,13 @@ p.products__diet-descr {
   .our-promise {
     background-position: left -50px center;
     padding: 12% 0 2% 0;
-    height: 75vh;
+    // height: 75vh;
   }
 }
 @media screen and (min-width: 992px) {
   .our-promise {
     padding: 15% 0 10% 0;
-    height: 90vh;
+    // height: 90vh;
   }
 }
 
@@ -1610,6 +1624,17 @@ p.products__diet-descr {
   display: inline-block;
   font-size: 2em;
 }
+.footer__info .footer__social-media svg {
+  cursor: pointer;
+  display: inline-block;
+  fill: white;
+  height: 1.5em;
+  transition: all 0.25s ease-in-out;
+}
+.footer__info .footer__social-media svg:hover, .footer__info .footer__social-media svg:focus {
+  fill: var(--neutral-tan);
+}
+
 @media screen and (min-width: 992px) {
   .footer__info .footer__social-media .fab {
     font-size: 1.25em;
